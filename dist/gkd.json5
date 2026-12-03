@@ -1,7 +1,7 @@
 {
   id: 1794192532,
   name: 'cooly的订阅',
-  version: 14,
+  version: 15,
   author: 'cooly',
   updateUrl: 'https://raw.githubusercontent.com/cooly0531-beep/gkdkukude/main/dist/gkd.json5',
   checkUpdateUrl: './gkd.version.json5',
@@ -48,6 +48,13 @@
         {
           key: 3,
           name: '来自快照的规则 20:49',
+          rules: {
+            matches: '[id="tv.danmaku.bili:id/more_layout"] > ImageView'
+          }
+        },
+        {
+          key: 4,
+          name: '来自快照的规则 17:19',
           rules: {
             matches: '[id="tv.danmaku.bili:id/more_layout"] > ImageView'
           }
